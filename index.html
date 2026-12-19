@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wasiu Oluwasegun Olamilekan | Junior Data Scientist & ML Engineer</title>
+<meta name="description" content="Portfolio of Wasiu Oluwasegun Olamilekan: machine learning projects with deployed models, Streamlit apps and REST APIs.">
+<script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t)})()</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav">
+  <a href="index.html" style="text-decoration:none"><strong>WO</strong></a>
+  <div class="right">
+    <nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="projects.html">Projects</a><a href="index.html#contact">Contact</a></nav>
+    <button id="theme" type="button" aria-label="Switch theme">
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <div class="avatar"><img src="profile.jpg" alt="Portrait of Wasiu Oluwasegun Olamilekan" width="200" height="200"></div>
+    <div class="intro">
+      <div class="status">Open to junior data science and ML roles</div>
+      <h1>Wasiu Oluwasegun Olamilekan</h1>
+      <div class="role"><span id="typed">Junior Data Scientist</span><span class="caret" aria-hidden="true"></span></div>
+      <p class="lead">I build machine learning models and ship them as things people can use: a Streamlit app, a REST API, a web interface.</p>
+      <div class="btns">
+        <a class="btn primary" href="projects.html">View projects</a>
+        <a class="btn" href="https://github.com/Wasiu17">GitHub</a>
+        <a class="btn" href="mailto:Wasiuoluwasegun17@gmail.com">Email me</a>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <h2>Featured project</h2>
+    <p class="sub">My most complete work: a trained model, a production-style API and a web interface on top.</p>
+    <article class="card feature hover">
+      <div>
+        <div class="kicker">Deep learning, deployed</div>
+        <h3>Tomato disease classification</h3>
+        <ul>
+          <li>Neural network that classifies tomato leaf diseases from photos.</li>
+          <li>Served with TensorFlow Serving behind a FastAPI REST endpoint.</li>
+          <li>Upload a leaf and get the disease class with a confidence score.</li>
+        </ul>
+        <p><span class="tag">TensorFlow</span><span class="tag">TF Serving</span><span class="tag">FastAPI</span><span class="tag">JavaScript</span></p>
+        <a class="link" href="projects.html">See all projects</a>
+      </div>
+      <div class="pred" aria-label="Sample classifier output">
+          <div class="leafbox" role="img" aria-label="Illustration of a tomato leaf"></div>
+          <div class="bar top"><span>Early blight</span><i><b style="--w:92%"></b></i><span>92%</span></div>
+          <div class="bar"><span>Late blight</span><i><b style="--w:5%"></b></i><span>5%</span></div>
+          <div class="bar"><span>Healthy</span><i><b style="--w:3%"></b></i><span>3%</span></div>
+          <small>Illustrative output</small>
+        </div>
+    </article>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="bento" style="margin-top:24px">
+      <div class="card s2 skill hover"><h3>Data analysis</h3><p>Cleaning, preprocessing, EDA, statistics, SQL</p></div>
+      <div class="card s2 skill hover"><h3>Machine learning</h3><p>Regression, classification, clustering, model evaluation</p></div>
+      <div class="card s2 skill hover"><h3>Deep learning</h3><p>Neural networks with TensorFlow</p></div>
+      <div class="card s2 skill hover"><h3>Deployment</h3><p>FastAPI, TensorFlow Serving, Streamlit, REST APIs</p></div>
+      <div class="card s2 skill hover"><h3>Tools</h3><p>Python, Pandas, NumPy, Matplotlib, Seaborn, Git, Jupyter, Colab, Linux</p></div>
+      <div class="card s2 skill hover"><h3>Also</h3><p>Frontend development (HTML, CSS, JS) and web scraping</p></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <div class="bento" style="margin-top:24px">
+      <div class="card s4">
+        <p style="margin-top:0">I'm a computer science student who likes taking a model past the notebook. Each of my projects ends with something a person can use: an interface, an endpoint or an app.</p>
+        <p style="margin-bottom:0">I'm looking for a junior data science or machine learning role where I can keep learning while contributing to decisions backed by data.</p>
+      </div>
+      <ul class="card s2 facts" aria-label="Quick facts">
+        <li>Education <span>B.Sc. Computer Science</span></li>
+        <li>Since <span>2023</span></li>
+        <li>Location <span>Lagos, Nigeria</span></li>
+        <li>Language <span>English</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="card cta">
+      <h2>Let's work together</h2>
+      <p>I'm open to junior data science, machine learning and data analyst roles. Email is the fastest way to reach me.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:Wasiuoluwasegun17@gmail.com">Email me</a>
+        <a class="btn" href="https://github.com/Wasiu17">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Wasiu Oluwasegun Olamilekan</footer>
+<script src="script.js"></script>
+</body>
+</html>

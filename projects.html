@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Wasiu Oluwasegun Olamilekan</title>
+<meta name="description" content="Machine learning and deep learning projects by Wasiu Oluwasegun Olamilekan, with deployed models and live apps.">
+<script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t)})()</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav">
+  <a href="index.html" style="text-decoration:none"><strong>WO</strong></a>
+  <div class="right">
+    <nav aria-label="Main"><a href="index.html">Home</a><a href="projects.html" aria-current="page">Projects</a><a href="#contact">Contact</a></nav>
+    <button id="theme" type="button" aria-label="Switch theme">
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="pagehead intro">
+    <h1>Projects</h1>
+    <p class="sub">Three finished projects, each taken from raw data to something a person can use.</p>
+  </div>
+  <section style="padding-top:24px">
+    <article class="card feature hover" style="margin-bottom:14px">
+      <div>
+        <div class="kicker">Deep learning, deployed</div>
+        <h3>Tomato disease classification</h3>
+        <p><span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">TF Serving</span><span class="tag">FastAPI</span><span class="tag">HTML/CSS/JS</span></p>
+        <h4 style="font:700 .95rem var(--head);margin:0 0 6px">What I did</h4>
+        <ul>
+          <li>Prepared leaf image data and trained a neural network to classify tomato diseases.</li>
+          <li>Evaluated the model with appropriate metrics.</li>
+          <li>Deployed it with TensorFlow Serving and a FastAPI REST endpoint for real-time predictions.</li>
+          <li>Built a web interface to upload a leaf photo and see the class and confidence score.</li>
+        </ul>
+        <!-- TODO: add best metric, dataset size and number of classes -->
+        <a class="link" href="https://github.com/Wasiu17">View code on GitHub</a>
+      </div>
+      <div class="pred" aria-label="Sample classifier output">
+          <div class="leafbox" role="img" aria-label="Illustration of a tomato leaf"></div>
+          <div class="bar top"><span>Early blight</span><i><b style="--w:92%"></b></i><span>92%</span></div>
+          <div class="bar"><span>Late blight</span><i><b style="--w:5%"></b></i><span>5%</span></div>
+          <div class="bar"><span>Healthy</span><i><b style="--w:3%"></b></i><span>3%</span></div>
+          <small>Illustrative output</small>
+        </div>
+    </article>
+    <article class="card hover" style="margin-bottom:14px">
+      <div class="kicker">Machine learning with a live app</div>
+      <h3>Student performance prediction</h3>
+      <div class="detail">
+        <div><p><span class="tag">Python</span><span class="tag">Scikit-learn</span><span class="tag">Pandas</span><span class="tag">Seaborn</span><span class="tag">Streamlit</span></p><a class="shot" href="https://studentperformance-awanummnx8wppafc6kcrhr.streamlit.app/" aria-label="Open the live Student Performance Dashboard"><img src="student-app.jpg" alt="Screenshot of the Student Performance Dashboard Streamlit app showing the student profile form" width="1000" height="447" loading="lazy"></a></div>
+        <div>
+          <h4>What I did</h4>
+          <ul><li>Cleaned and processed student data for training.</li><li>Ran exploratory analysis to find factors that influence academic results.</li><li>Trained and evaluated models to predict performance.</li><li>Built a Streamlit app: enter student details and get a real-time prediction with visuals.</li></ul>
+          <h4>Results</h4>
+          <!-- TODO: add best model, metric and link to the live Streamlit app -->
+          <p>Add your best metric here.</p>
+          <a class="btn primary" style="display:inline-block;margin:0 14px 0 0;padding:9px 18px" href="https://studentperformance-awanummnx8wppafc6kcrhr.streamlit.app/">Open live app</a><a class="link" href="https://github.com/Wasiu17">View code on GitHub</a>
+        </div>
+      </div>
+    </article>
+    <article class="card hover" style="margin-bottom:14px">
+      <div class="kicker">Classification and analysis</div>
+      <h3>Customer churn prediction</h3>
+      <div class="detail">
+        <div><p><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Scikit-learn</span></p></div>
+        <div>
+          <h4>What I did</h4>
+          <ul><li>Explored customer behaviour to find the patterns behind churn.</li><li>Cleaned and prepared the data with Pandas.</li><li>Built classification models and evaluated them with accuracy, precision, recall and F1-score.</li><li>Identified the main reasons customers leave.</li></ul>
+          <h4>Results</h4>
+          <!-- TODO: add best model, F1/recall and the top churn drivers -->
+          <p>Add your best metric here.</p>
+          <a class="link" href="https://github.com/Wasiu17">View code on GitHub</a>
+        </div>
+      </div>
+    </article>
+    <div class="card soon"><h3 style="font-size:1.1rem">More projects coming soon</h3></div>
+  </section>
+
+  <section id="contact">
+    <div class="card cta">
+      <h2>Interested in working together?</h2>
+      <p>I'm open to junior data science, machine learning and data analyst roles.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:Wasiuoluwasegun17@gmail.com">Email me</a>
+        <a class="btn" href="https://github.com/Wasiu17">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Wasiu Oluwasegun Olamilekan</footer>
+<script src="script.js"></script>
+</body>
+</html>
